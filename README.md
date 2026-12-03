@@ -25,7 +25,7 @@ I've spent almost a decade building products from scratch at PwC, Meta and, most
 - Helping people build their own AI-powered teams
 
 # 🌍 Find Me Elsewhere
-[My LinkedIn][https://www.linkedin.com/in/kam-rai/]
+My LinkedIn: [https://www.linkedin.com/in/kam-rai/]
 
 If you're working on AI adoption and deployment, I'd love to hear about it.
 
