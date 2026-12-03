@@ -8,7 +8,7 @@ I've spent almost a decade building products from scratch at PwC, Meta and, most
 
 # 🚀 What I Build
 - AI adoption and deployment, taking AI from pilot to something teams use every day
-- 0→1 products in regulated industries (legal, risk, cyber security)
+- 0 to 1 products in regulated industries (legal, risk, cyber security)
 - Workflow automation that removes manual work 
 
 # 🔭 Curious About
