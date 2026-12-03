@@ -20,7 +20,6 @@ I've spent almost a decade building products from scratch at PwC, Meta and, most
 # 🧠 What I Care About
 - Building AI that works beyond the demo, because adoption is the real measure of success
 - Helping non-technical teams get confident using AI
-- Bringing more women and underrepresented people into tech, as a mentor with Routes, Bae HQ and Tech She Can
 - Turning product people into builders
 - Helping people build their own AI-powered teams
 
